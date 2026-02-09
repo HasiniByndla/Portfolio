@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* Header */
+.header {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* About */
+.about {
+  display: flex;
+  align-items: center;
+  padding: 50px;
+  background-color: white;
+  gap: 30px;
+}
+
+.about img {
+  width: 150px;
+  border-radius: 50%;
+}
+
+/* Skills */
+.skills {
+  padding: 40px;
+  background-color: #eaeaea;
+}
+
+.skills ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.skills li {
+  background: #222;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+/* Projects */
+.projects {
+  padding: 40px;
+  background-color: white;
+}
+
+.project-box {
+  background: #f0f0f0;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 8px;
+}
+
+/* Resume */
+.resume {
+  text-align: center;
+  padding: 40px;
+  background-color: #eaeaea;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #222;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* Contact */
+.contact {
+  padding: 40px;
+  text-align: center;
+  background-color: white;
+}
+
+/* Footer */
+.footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
